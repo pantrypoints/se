@@ -110,12 +110,4 @@ utilitarianism they are of course being perfectly rational if they feel like tha
 
 Third, there are the daily troubles and expectations of trouble everyone has to struggle with in any social system—the frictions and disappointments, the greater and smaller unpleasant events that hurt, annoy and thwart. 
 
-I suppose that every one of us is more or less in the habit of attributing them wholly to that part of reality which lies without his skin, and emotional attachment to the social order—i.e., the very thing capitalism is constitutionally unable to produce—is necessary in order to overcome the hostile impulse by which we
-react to them. If there is no emotional attachment, then that impulse has its
-way and grows into a permanent constituent of our psychic setup.
-Fourth, the ever-rising standards of life and particularly the leisure that
-modern capitalism provides for the fully employed workman…well, there is
-no need for me to finish the sentence or to elaborate one of the truest, oldest
-and most stodgy of all arguments which unfortunately is but too true. Secular
-improvement that is taken for granted and coupled with individual insecurity
-that is acutely resented is of course the best recipe for breeding social unrest.
+I suppose that every one of us is more or less in the habit of attributing them wholly to that part of reality which lies without his skin, and emotional attachment to the social order—i.e., the very thing capitalism is constitutionally unable to produce—is necessary in order to overcome the hostile impulse by which we react to them. If there is no emotional attachment, then that impulse has its way and grows into a permanent constituent of our psychic setup. Fourth, the ever-rising standards of life and particularly the leisure that modern capitalism provides for the fully employed workman…well, there is no need for me to finish the sentence or to elaborate one of the truest, oldest and most stodgy of all arguments which unfortunately is but too true. Secular improvement that is taken for granted and coupled with individual insecurity that is acutely resented is of course the best recipe for breeding social unrest.

@@ -12,15 +12,7 @@ weight: 50
 
 Nevertheless, neither the opportunity of attack nor real or fancied grievances are in themselves sufficient to produce, however strongly they may favor, the emergence of active hostility against a social order.
 
-For such an atmosphere
-to develop it is necessary that there be groups to whose interest it is to work
-up and organize resentment, to nurse it, to voice it and to lead it. As will be
-shown in Part IV, the mass of people never develops definite opinions on its
-own initiative. Still less is it able to articulate them and to turn them into
-consistent attitudes and actions. All it can do is to follow or refuse to follow
-such group leadership as may offer itself. Until we have discovered social
-groups that will qualify for that role our theory of the atmosphere of hostility
-to capitalism is incomplete.
+For such an atmosphere to develop it is necessary that there be groups to whose interest it is to work up and organize resentment, to nurse it, to voice it and to lead it. As will be shown in Part IV, the mass of people never develops definite opinions on its own initiative. Still less is it able to articulate them and to turn them into consistent attitudes and actions. All it can do is to follow or refuse to follow such group leadership as may offer itself. Until we have discovered social groups that will qualify for that role our theory of the atmosphere of hostility to capitalism is incomplete.
 
 Broadly speaking, conditions favorable to general hostility to a social
 system or specific attack upon it will in any case tend to call forth groups that will exploit them. But in the case of capitalist society there is a further fact to be noted: unlike any other type of society, capitalism inevitably and by virtue
@@ -43,15 +35,7 @@ usually associated with the con cept of social classes. Again, they cannot be
 simply defined as the sum total of all the people who have had a higher
 education; that would obliterate the most important features of the type. 
 
-Yet
-anyone who had—and, save exceptional cases, nobody who had not—is a
-potential intellectual; and the fact that their minds are all similarly furnished
-facilitates understanding between them and constitutes a bond. Nor would
-it serve our purpose to make the concept coextensive with the membership
-of the liberal professions; physicians or lawyers for instance are not
-intellectuals in the relevant sense unless they talk or write about subjects
-outside of their professional competence which no doubt they often do—
-particularly the lawyers. 
+Yet anyone who had—and, save exceptional cases, nobody who had not—is a potential intellectual; and the fact that their minds are all similarly furnished facilitates understanding between them and constitutes a bond. Nor would it serve our purpose to make the concept coextensive with the membership of the liberal professions; physicians or lawyers for instance are not intellectuals in the relevant sense unless they talk or write about subjects outside of their professional competence which no doubt they often do— particularly the lawyers.
 
 Yet there is a close connection between the
 intellectuals and the professions. For some professions—especially if we
@@ -147,43 +131,15 @@ went out of his way to honor the man. Obviously he wanted more than
 silence and, as a matter of fact, he received full value for his gifts.
 
 
-product but partly an independent phenomenon due to the access of wealth
+<!-- product but partly an independent phenomenon due to the access of wealth
 and weight which came to the industrial bourgeoisie and to the incident
 increase in the political importance of an anonymous public opinion—all
 these boons, as well as increasing freedom from restraint, are by-products
-of the capitalist engine.
+of the capitalist engine. -->
 
-In the first three-quarters of the eighteenth century the individual
-patron was slow to lose the paramount importance in the intellectual’s
-career that he had held at the beginning. But in the peak successes at
-least, we clearly discern the growing importance of the new element—
-the support of the collective patron, the bourgeois public. In this as in
-every other respect, Voltaire affords an invaluable instance. His very
-superficiality that made it possible for him to cover everything from
-religion to Newtonian optics, allied to indomitable vitality and an
-insatiable curiosity, a perfect absence of inhibitions, an unerring instinct
-for and a wholesale acceptance of the humors of his time, enabled that
-uncritical critic and mediocre poet and historian to fascinate—and to sell.
-He also speculated, cheated, accepted gifts and appointments, but there
-was always the independence founded on the solid base of his success
-with the public. Rousseau’s case and type, though entirely different,
-would be still more instructive to discuss.
+In the first 3 quarters of the 18th century, the individual patron was slow to lose the paramount importance in the intellectual’s career that he had held at the beginning. But in the peak successes at least, we clearly discern the growing importance of the new element— the support of the collective patron, the bourgeois public. In this as in every other respect, Voltaire affords an invaluable instance. His very superficiality that made it possible for him to cover everything from religion to Newtonian optics, allied to indomitable vitality and an insatiable curiosity, a perfect absence of inhibitions, an unerring instinct for and a wholesale acceptance of the humors of his time, enabled that uncritical critic and mediocre poet and historian to fascinate—and to sell. He also speculated, cheated, accepted gifts and appointments, but there was always the independence founded on the solid base of his success with the public. Rousseau’s case and type, though entirely different, would be still more instructive to discuss.
 
-In the last decades of the eighteenth century a striking episode displayed
-the nature of the power of a free-lance intellectual who has nothing to work
-with but the socio-psychological mechanism called Public Opinion. This
-happened in England, the country that was then farthest advanced on the
-road of capitalist evolution. John Wilkes’ attacks on the political system of
-England, it is true, were launched under uniquely favorable circumstances;
-moreover, it cannot be said that he actually upset the Earl of Bute’s
-government which never had any chance and was bound to fall for a dozen
-other reasons; but Wilkes’ North Briton was nevertheless the last straw that
-broke…Lord Bute’s political back. No. 45 of the North Briton was the first
-discharge in a campaign that secured the abolition of general warrants and
-made a great stride toward the freedom of the press and of elections. This
-does not amount to making history or to creating the conditions for a change
-in social institutions, but it does amount to playing, say, the role of a
-midwife’s assistant. 7 
+In the last decades of the eighteenth century a striking episode displayed the nature of the power of a free-lance intellectual who has nothing to work with but the socio-psychological mechanism called Public Opinion. This happened in England, the country that was then farthest advanced on the road of capitalist evolution. John Wilkes’ attacks on the political system of England, it is true, were launched under uniquely favorable circumstances; moreover, it cannot be said that he actually upset the Earl of Bute’s government which never had any chance and was bound to fall for a dozen other reasons; but Wilkes’ North Briton was nevertheless the last straw that broke…Lord Bute’s political back. No. 45 of the North Briton was the first discharge in a campaign that secured the abolition of general warrants and made a great stride toward the freedom of the press and of elections. This does not amount to making history or to creating the conditions for a change in social institutions, but it does amount to playing, say, the role of a midwife’s assistant. 7
 
 <!-- 7 I do not fear that any historian of politics will find that I have exaggerated the importance
 of Wilkes’ success. But I do fear objection to my calling him a free lance and to the implication
@@ -193,15 +149,7 @@ that this was not of decisive importance and that all the support and all the mo
 he got afterwards were but a consequence of and tribute to previous success and to a position
 independently acquired with the public. -->
 
-The inability of Wilkes’ enemies to thwart him is the most significant fact about it all. They evidently had all the power of
-organized government at their command. Yet something drove them back.
-In France, the years preceding the revolution and the revolution itself
-brought the rabble-raising tabloid (Marat, Desmoulins), which however did
-not, like ours, completely jettison style and grammar. But we must hurry on.
-The Terror and, more systematically, the First Empire put an end to this. Then
-followed a period, interrupted by the rule of the roi bourgeois, of more or less
-resolute repression that lasted until the Second Empire felt compelled to loosen
-the reins—about the middle sixties. 
+The inability of Wilkes’ enemies to thwart him is the most significant fact about it all. They evidently had all the power of organized government at their command. Yet something drove them back. In France, the years preceding the revolution and the revolution itself brought the rabble-raising tabloid (Marat, Desmoulins), which however did not, like ours, completely jettison style and grammar. But we must hurry on. The Terror and, more systematically, the First Empire put an end to this. Then followed a period, interrupted by the rule of the roi bourgeois, of more or less resolute repression that lasted until the Second Empire felt compelled to loosen the reins—about the middle sixties.
 
 In central and southern Europe this period
 also lasted about as long, and in England analogous conditions prevailed from
@@ -213,21 +161,7 @@ prolonged and determined—made during that period by practically all
 European governments to bring the intellectuals to heel Their histories
 were nothing but so many different versions of Wilkes exploits. 
 
-In
-capitalist society—or in a society that contains a capitalist element of
-decisive importance—any attack on the intellectuals must run up against
-the private fortresses of bourgeois business which, or some of which, will
-shelter the quarry. Moreover such an attack must proceed according to
-bourgeois principles of legislative and administrative practice which no
-doubt may be stretched and bent but will checkmate prosecution beyond
-a certain point. Lawless violence the bourgeois stratum may accept or
-even applaud when thoroughly roused or frightened, but only temporarily.
-In a purely bourgeois regime like that of Louis Philippe, troops may fire
-on strikers, but the police cannot round up intellectuals or must release
-them forthwith; otherwise the bourgeois stratum, however strongly
-disapproving some of their. doings, will rally behind them because the
-freedom it disapproves cannot be crushed without also crushing the
-freedom it approves.
+In capitalist society—or in a society that contains a capitalist element of decisive importance—any attack on the intellectuals must run up against the private fortresses of bourgeois business which, or some of which, will shelter the quarry. Moreover such an attack must proceed according to bourgeois principles of legislative and administrative practice which no doubt may be stretched and bent but will checkmate prosecution beyond a certain point. Lawless violence the bourgeois stratum may accept or even applaud when thoroughly roused or frightened, but only temporarily. In a purely bourgeois regime like that of Louis Philippe, troops may fire on strikers, but the police cannot round up intellectuals or must release them forthwith; otherwise the bourgeois stratum, however strongly disapproving some of their. doings, will rally behind them because the freedom it disapproves cannot be crushed without also crushing the freedom it approves.
 
 Observe that I am not crediting the bourgeoisie with an unrealistic dose
 of generosity or idealism. Nor am I unduly stressing what people think and
@@ -241,22 +175,9 @@ bourgeois institutions and drastically reduce the individual freedom of all
 strata of the nation. And such a government is not likely—it would not even
 be able—to stop short of private enterprise.
 
-From this follows both the unwillingness and the inability of the
-capitalist order to control its intellectual sector effectively. The
-unwillingness in question is unwillingness to use methods consistently
-that are uncongenial to the mentality shaped by the capitalist process; the
-inability is the inability to do so within the frame of institutions shaped
-by the capitalist process and without submitting to non-bourgeois rule.
-Thus, on the one hand, freedom of public discussion involving freedom
-to nibble at the foundations of capitalist society is inevitable in the long
-run. On the other hand, the intellectual group cannot help nibbling,
-because it lives on criticism and its whole position depends on criticism
-that stings; and criticism of persons and of current events will, in a
-situation in which nothing is sacrosanct, fatally issue in criticism of
-classes and institutions.
+From this follows both the unwillingness and the inability of the capitalist order to control its intellectual sector effectively. The unwillingness in question is unwillingness to use methods consistently that are uncongenial to the mentality shaped by the capitalist process; the inability is the inability to do so within the frame of institutions shaped by the capitalist process and without submitting to non-bourgeois rule. Thus, on the one hand, freedom of public discussion involving freedom to nibble at the foundations of capitalist society is inevitable in the long run. On the other hand, the intellectual group cannot help nibbling, because it lives on criticism and its whole position depends on criticism that stings; and criticism of persons and of current events will, in a situation in which nothing is sacrosanct, fatally issue in criticism of classes and institutions.
 
-5. A few strokes will complete the modern picture. There are the
-increasing means. There is the increase in the standard of life and in the
+5. A few strokes will complete the modern picture. There are the increasing means. There is the increase in the standard of life and in the
 leisure of the masses that changed and is still changing the composition
 of the collective patron for the tastes of whom the intellectuals have to
 provide. There was and is the further cheapening of the book and

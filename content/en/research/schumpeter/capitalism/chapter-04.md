@@ -40,14 +40,7 @@ Thus, the
 economic category “labor” and the social class “proletariat” are, on principle
 at least, made congruent, in fact identical. 
 
-Or the economists’ functional
-distribution—that is to say, the explanation of the way in which incomes
-emerge as returns to productive services irrespective of what social class any
-recipient of such a return may belong to—enters the Marxian system only
-in the form of distribution between social classes and thus acquires a
-different connotation. Or capital in the Marxian system is capital only if in
-the hands of a distinct capitalist class. The same things, if in the hands of
-the workmen, are not capital.
+Or the economists’ functional distribution—that is to say, the explanation of the way in which incomes emerge as returns to productive services irrespective of what social class any recipient of such a return may belong to—enters the Marxian system only in the form of distribution between social classes and thus acquires a different connotation. Or capital in the Marxian system is capital only if in the hands of a distinct capitalist class. The same things, if in the hands of the workmen, are not capital.
 
 There cannot be any doubt about the access of vitality which comes to
 analysis thereby. The ghostly concepts of economic theory begin to breathe.
@@ -59,13 +52,7 @@ least three laymen to every trained economist and even this economist is as a ru
 only in that qualified sense defined in the introduction to this part: he worships at the shrine,
 but he turns his back upon it when he does his research. -->
 
-The bloodless theorem descends into agmen, pulverem et clamorem; without
-losing its logical quality, it is no longer a mere proposition about the logical
-properties of a system of abstractions; it is the stroke of a brush that is
-painting the wild jumble of social life. Such analysis conveys not only richer
-meaning of what all economic analysis describes but it embraces a much
-broader field—it draws every kind of class action into its picture, whether
-or not this class action conforms to the ordinary rules of business procedure.
+The bloodless theorem descends into agmen, pulverem et clamorem; without losing its logical quality, it is no longer a mere proposition about the logical properties of a system of abstractions; it is the stroke of a brush that is painting the wild jumble of social life. Such analysis conveys not only richer meaning of what all economic analysis describes but it embraces a much broader field—it draws every kind of class action into its picture, whether or not this class action conforms to the ordinary rules of business procedure.
 
 Wars, revolutions, legislation of all types, changes in the structure of governments, in short all the things that non-Marxian economics treats
 simply as external disturbances do find their places side by side with, say,
@@ -116,5 +103,3 @@ But they are wedded by force and neither of them can breathe.
 Marxists claim that their system solves all the great problems that baffle non-Marxian economics.
 
 But it really solves it by emasculating the problems.
-
-
