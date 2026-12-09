@@ -1,6 +1,6 @@
 ---
 heading: "Unit 1"
-title: "NDP: The Alternative to GDP"
+title: "RDP: The Alternative to GDP"
 # /part-3/7d
 date: 2020-12-14
 weight: 6
@@ -18,7 +18,11 @@ aliases:
 
 Supereconomics uses Purchasing Power as its alternative to GDP, as explained in [The Digression on the Value of Silver](/research/smith/wealth-of-nations/book-1/chapter-11/part-3b-d1a1) of the Wealth of Nations.
 
-In that Digression, Adam Smith proved that money supply does not correlate with a society's wealth or poverty. Instead, it is the money price of some rude produce relative to the main food grain (such as wheat) which is the clearest indicator of a society's wealth or poverty.
+Purchasing Power is exchangeable value in the actual purchase setting. 
+
+A society's purchasing power does not correlate to its money supply. Instead, it is directly related to the real exchangeable value of commodities relative to the common food of the people, which is usually rice or wheat.
+
+<!-- In that Digression, Adam Smith proved that money supply does not correlate with a society's wealth or poverty. Instead, it is the money price of some rude produce relative to the main food grain (such as wheat) which is the clearest indicator of a society's wealth or poverty. -->
 
 For example, if a haircut is $3 when rice is $1 per kilo in normal times, then haircuts have a normal ratio of `1 : 3`. 
 
@@ -83,20 +87,20 @@ Finding an easy proof of a country's prosperity may be useful to the public.
 {{< /q >}}
 
 
-## The Net Domestic Product or NDP
+## The Real Domestic Product or RDP
 
-The combined realized productivity of everyone makes up the Net Domestic Product or NDP. 
+The combined realized real productivity of everyone makes up the Real Domestic Product or RDP. 
 
-We can say that the NDP is the **the aggregate purchasing power of a society**. 
+We can say that the RDP is the **the aggregate purchasing power or exchangable value of a society**. 
 
-GDP or gross domestic product is the NDP that is combined with the effort needed to facilitate those exchanges, manifesting as the financial and insurance system. 
+GDP or gross domestic product is the RDP that is combined with the effort needed to facilitate those exchanges, manifesting as the financial and insurance system. 
 
 We thus notate GDP as:
 
 {{< box >}}
-### GDP = NDP + $
+### GDP = RDP + $
 
-- NDP: Net Domestic Product
+- RDP: Real Domestic Product
 - GDP: Gross Domestic Product
 - $: Gross Revenue of the entire financial system and insurance of a society
 {{< /box >}}
@@ -111,16 +115,22 @@ The money which circulates the society's whole revenue among its members makes n
 {{< /q >}}
 
 
-For example, a family has no internal financial system that charges the children a fee each time their mother cooks a meal for them. Instead, they pay back by getting good grades and doing as they're told. Family life would actually be more difficult and unnatural if the parents imposed such a financial system. 
+For example, a family has no internal financial system that charges the children a fee each time their mother cooks a meal for them. Instead, they pay back by getting good grades and doing as they're told. 
+
+Family life would actually be more difficult and unnatural if the parents imposed such a financial system, as the parents would need to notate the debit and credit of the transactions with the children and each other. This would take energy away from the actual production of the family:
+- The wife would have to notate the cost of each ingredient, time spent cooking and clearning
+- The children would have to notate the dollar value of their grades which correlates to their hours spent studying
+- The husband would notate how much gasoline was used transporting the children versus transporting his wife
+
 
 The increase in economic difficulties in most countries are thus caused by the financial system growing more powerful. This is explained by financier Jeremy Grantham himself:
 
 {{< youtube hIKG2YpFoFQ >}}
 
 
-## Ways to Get the NDP
+## Ways to Get the RDP
 
-There are 2 ways to get the NDP, just as there are 2 ways to get the GDP:
+There are 2 ways to get the RDP, just as there are 2 ways to get the GDP:
 
 1. Top-Down  
 2. Bottom-Up 
@@ -133,6 +143,8 @@ There are 2 ways to get the NDP, just as there are 2 ways to get the GDP:
 <!-- Purchasing power is the net revenue from GDP or gross revenue of a society. It is made up of the net profits that go to the wallets or vaults of business owners, and wages that goes to the wallets or bags of employees. Unlike the GDP of Economics which is only measured in currency, the purchasing power of Superphysics is measured in both money and non-money as grains. -->
 
 This approach deducts the effort of society in maintaing the money-system that circulates the real value between people. Currently, this effort manifests as the banking, financial, and insurance systems. 
+
+We call the RDP derived from this as the NDP or Net Domestic Product
 
 <!-- In the past, it was the imperial system of the Romans and ancient Chinese made up of a rent-seeking class* of tax collectors and eunuchs. 
 
@@ -178,7 +190,7 @@ An NDP system would expose the lack of real value in an economy immedately so th
 
 ### Bottom-Up
 
-Governments will likely stick to the GDP system instead of excluding the revenue of its financial system. So we can build the NDP from the bottom-up by computing the actual purhases of people relative to the past and those of other countries. 
+Governments will likely stick to the GDP system instead of excluding the revenue of its financial system. So we can build the RDP from the bottom-up by computing the actual purhases of people relative to the past and those of other countries. 
 
 For example, we can compare the value of the purchases of 5 people for this month with their purchases last month and last year. To eliminate the financial aspect, we measure the value in grains through a grain index, instead of money. 
 
@@ -232,7 +244,7 @@ Both Economics and Supereconomics will conclude that Singapore is the most prosp
 - Because the poor benefit in Vietnam, the policies are likely pro-poor and anti-rich, consistent with Communism
 - Because the rich benefit in the Philippines, the policies are likely pro-rich and anti-poor, consistent with oligarchy
 
-So by combining GDP, Grain index, NDP and personal NDP, we can get a more granular picture of the real economic situation of a society. By plotting the ratios of prices of different products and services relative to the Grain index annually, we can:
+So by combining GDP, Grain index, NDP and personal RDP, we can get a more granular picture of the real economic situation of a society. By plotting the ratios of prices of different products and services relative to the Grain index annually, we can:
 - determine the economic direction of a society
 - better iron out kinks in a society's supply and demand 
 - plot the data backwards to show when the grain ratios started to change so that we can pinpoint specific laws that caused the problem or improvement. 
@@ -242,7 +254,7 @@ Thus, by getting a country's historical annual Supereconomic Purchasing Power, w
 
 ### Pantrypoints
 
-To simplify this system, we will use a platform called [Pantrypoints](https://pantrypoints.com) that assigns grain value as points and aggregates the totals to automatically compute the NDP without going through the financial system. 
+To simplify this system, we will use a platform called [Pantrypoints](https://pantrypoints.com) that assigns grain value as points and aggregates the totals to automatically compute the NDP without going through the financial system. This will get the RDP granularly.
 
 Machine learning will then plot and project economic growth to help policymakers decide how to shape the economy.  
 
@@ -252,7 +264,7 @@ Machine learning will then plot and project economic growth to help policymakers
 
 ## Bye Bye GDP Problems
 
-Our system allows everyone to know the real economic status of their city or country via the NDP. 
+Our system allows everyone to know the real economic status of their city or country via the RDP. 
 
 This is different from Modern Economics which measures national wealth top-down through GDP and its sustainability through the CPI (consumer price index), both measured in currency. 
 
@@ -263,7 +275,7 @@ GDP makes it difficult to value goods and services during bubbles and hyperinfla
 
 Under Economics, a country can theoretically have a single giant corporation exporting everything, having huge GDP while its workers starve to produce those exports at low cost. A GDP standard would still rate the starving country as wealthy. Countries even tweak their GDP numbers artificially to give an illusion that their economy is so good and their leaders are so effective.
 
-Our NDP standard, on the other hand, would properly expose the real poverty hidden by the nominal wealth just as it exposed the hidden middle-class poverty in Vietnam and the real poverty in the Philippines. 
+Our RDP standard, on the other hand, would properly expose the real poverty hidden by the nominal wealth just as it exposed the hidden middle-class poverty in Vietnam and the real poverty in the Philippines. 
 
 Some organizations advocate a [GDP 2.0](https://equitablegrowth.org/gdp-2-0-measuring-who-prospers-when-the-u-s-economy-grows/) which measures income and other things. However, their flaw is that those are still measured in money which is volatile to begin with.   
 

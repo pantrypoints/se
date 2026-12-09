@@ -86,7 +86,7 @@ This is called value in use.
 
 > 2. It sometimes expresses the power of purchasing other goods that object conveys.
 
-This is called value in exchange,
+This is called value in exchange.
 
 The things which have the greatest value in use have frequently little or no value in exchange.
 
