@@ -5,5 +5,6 @@ linkTitle: Section 3
 description: "Section 3 of Part 1 of the Simplified Theory of Moral Sentiments by Adam Smith"
 c: "indigo"
 weight: 4
+icon: "Adam Smith"
 # date: 2022-04-26
 ---

@@ -5,6 +5,7 @@ linkTitle: Section 2
 description: "Section 2 of Part 1 of the Simplified Theory of Moral Sentiments by Adam Smith"
 c: "indigo"
 # date: 2022-04-30
+icon: "Adam Smith"
 weight: 4
 writer:
   name: Adam Smith
